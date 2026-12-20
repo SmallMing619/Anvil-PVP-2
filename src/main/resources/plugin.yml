@@ -1,0 +1,12 @@
+name: AnvilEnchant
+version: 1.0
+main: me.ming.anvilenchant.AnvilEnchant
+api-version: '26.2'
+commands:
+  anvilench:
+    description: 開啟鐵砧附魔介面（/anvilench reload 重新載入設定）
+permissions:
+  anvilenchant.use:
+    default: true
+  anvilenchant.admin:
+    default: op

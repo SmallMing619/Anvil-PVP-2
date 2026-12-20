@@ -1,0 +1,11 @@
+cost-per-level: 3               # 升到 N 級要花 N × 這個數字 的經驗等級
+refund-percent: 0               # 右鍵降級時退還的經驗比例（0 = 不退，100 = 全退）
+allow-exceed-max: false         # PvP 服建議保持 false
+exceed-max-level: 10            # 突破時的最高等級
+combat-block-seconds: 10        # 被打或打人後幾秒內不能開介面/附魔，0 = 關閉
+enabled-worlds: []              # 只允許這些世界使用，留空 = 所有世界
+blacklist:                      # 禁止升級的附魔（仍會顯示，但不能附；已有的可以右鍵降級移除）
+  - knockback
+max-levels:                     # 單獨限制上限（不會超過原版上限，除非 allow-exceed-max）
+  protection: 4
+  sharpness: 5
